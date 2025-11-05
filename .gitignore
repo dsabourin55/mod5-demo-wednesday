@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+.vscode/
+
+mod5-demo-wednesday-firebase-adminsdk-fbsvc-f4d1d1b303.json
+
+logs/
+
+.env
